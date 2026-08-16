@@ -1,0 +1,25 @@
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+
+# Generated output
+output/cache/
+output/images/
+
+# Local IDE settings
+.vscode/
+
+# Local PDF documents
+data/**/*.pdf
+
+# OS-generated files
+.DS_Store

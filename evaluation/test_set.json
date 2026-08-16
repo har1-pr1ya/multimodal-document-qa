@@ -1,0 +1,152 @@
+[
+    {
+      "id": 1,
+      "question": "What is the accuracy of Human vs Bot Random Forest model?",
+      "gold_answer": "0.98",
+      "source_page_hint": "page 39"
+    },
+    {
+      "id": 2,
+      "question": "What is the F1-score of Human vs Bot Random Forest?",
+      "gold_answer": "0.96",
+      "source_page_hint": "page 39"
+    },
+    {
+      "id": 3,
+      "question": "What is the accuracy of Bot Typology classifier?",
+      "gold_answer": "1.00",
+      "source_page_hint": "page 39"
+    },
+    {
+      "id": 4,
+      "question": "What is the ROC AUC of the binary classifier?",
+      "gold_answer": "0.9968",
+      "source_page_hint": "page 38"
+    },
+    {
+      "id": 5,
+      "question": "What is the precision of Human vs Bot Random Forest?",
+      "gold_answer": "0.98",
+      "source_page_hint": "page 39"
+    },
+    {
+      "id": 6,
+      "question": "What is the recall of Human vs Bot Random Forest?",
+      "gold_answer": "0.98",
+      "source_page_hint": "page 39"
+    },
+    {
+      "id": 7,
+      "question": "How many Amplifier bots are in the dataset?",
+      "gold_answer": "4912",
+      "source_page_hint": "page 38"
+    },
+    {
+      "id": 8,
+      "question": "How many Follower bots are in the dataset?",
+      "gold_answer": "3202",
+      "source_page_hint": "page 38"
+    },
+    {
+      "id": 9,
+      "question": "How many Spam bots are in the dataset?",
+      "gold_answer": "1000",
+      "source_page_hint": "page 38"
+    },
+    {
+      "id": 10,
+      "question": "What oversampling technique is used to handle class imbalance?",
+      "gold_answer": "SMOTE",
+      "source_page_hint": "page 31"
+    },
+    {
+      "id": 11,
+      "question": "What is the n_estimators value used in the Random Forest model?",
+      "gold_answer": "150",
+      "source_page_hint": "page 31"
+    },
+    {
+      "id": 12,
+      "question": "What is the max_depth value used in the Random Forest model?",
+      "gold_answer": "25",
+      "source_page_hint": "page 31"
+    },
+    {
+      "id": 13,
+      "question": "What library is used for model explainability?",
+      "gold_answer": "SHAP",
+      "source_page_hint": "page 8"
+    },
+    {
+      "id": 14,
+      "question": "What framework is used for the web interface?",
+      "gold_answer": "Streamlit",
+      "source_page_hint": "page 8"
+    },
+    {
+      "id": 15,
+      "question": "What Python library interfaces with the Twitter API?",
+      "gold_answer": "Tweepy",
+      "source_page_hint": "page 7"
+    },
+    {
+      "id": 16,
+      "question": "What library is used to model and analyze user interaction graphs?",
+      "gold_answer": "NetworkX",
+      "source_page_hint": "page 7"
+    },
+    {
+      "id": 17,
+      "question": "What library is used to compute sentiment polarity of tweets?",
+      "gold_answer": "TextBlob",
+      "source_page_hint": "page 25"
+    },
+    {
+      "id": 18,
+      "question": "What is the minimum RAM requirement?",
+      "gold_answer": "16 GB",
+      "source_page_hint": "page 5"
+    },
+    {
+      "id": 19,
+      "question": "What is the minimum storage requirement?",
+      "gold_answer": "At least 35 GB free space",
+      "source_page_hint": "page 5"
+    },
+    {
+      "id": 20,
+      "question": "What programming language is used?",
+      "gold_answer": "Python 3.10 or later",
+      "source_page_hint": "page 6"
+    },
+    {
+      "id": 21,
+      "question": "What is the macro F1 score on training folds?",
+      "gold_answer": "0.96",
+      "source_page_hint": "page 38"
+    },
+    {
+      "id": 22,
+      "question": "How many recent tweets does collect_tweets fetch per account?",
+      "gold_answer": "15",
+      "source_page_hint": "page 24"
+    },
+    {
+      "id": 23,
+      "question": "What version control system is used?",
+      "gold_answer": "Git and GitHub",
+      "source_page_hint": "page 6"
+    },
+    {
+      "id": 24,
+      "question": "What is the precision of the Bot Typology classifier?",
+      "gold_answer": "1.00",
+      "source_page_hint": "page 39"
+    },
+    {
+      "id": 25,
+      "question": "What IDE is used for development?",
+      "gold_answer": "Visual Studio Code",
+      "source_page_hint": "page 8"
+    }
+  ]

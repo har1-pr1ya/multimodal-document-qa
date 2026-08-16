@@ -1,0 +1,234 @@
+{
+  "summary": {
+    "total": 25,
+    "exact_match": 68.0,
+    "token_f1": 70.0
+  },
+  "per_question": [
+    {
+      "id": 1,
+      "question": "What is the accuracy of Human vs Bot Random Forest model?",
+      "gold_answer": "0.98",
+      "predicted": "0.98",
+      "confidence": 9.371,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 2,
+      "question": "What is the F1-score of Human vs Bot Random Forest?",
+      "gold_answer": "0.96",
+      "predicted": "0.96",
+      "confidence": 9.568,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 3,
+      "question": "What is the accuracy of Bot Typology classifier?",
+      "gold_answer": "1.00",
+      "predicted": "1.00",
+      "confidence": 8.245,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 4,
+      "question": "What is the ROC AUC of the binary classifier?",
+      "gold_answer": "0.9968",
+      "predicted": "0.9968",
+      "confidence": 5.669,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 5,
+      "question": "What is the precision of Human vs Bot Random Forest?",
+      "gold_answer": "0.98",
+      "predicted": "0.98 0.98 0.98",
+      "confidence": 9.191,
+      "exact_match": 0,
+      "token_f1": 0.5
+    },
+    {
+      "id": 6,
+      "question": "What is the recall of Human vs Bot Random Forest?",
+      "gold_answer": "0.98",
+      "predicted": "0.98",
+      "confidence": 8.398,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 7,
+      "question": "How many Amplifier bots are in the dataset?",
+      "gold_answer": "4912",
+      "predicted": "4912",
+      "confidence": 7.793,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 8,
+      "question": "How many Follower bots are in the dataset?",
+      "gold_answer": "3202",
+      "predicted": "3202",
+      "confidence": 5.596,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 9,
+      "question": "How many Spam bots are in the dataset?",
+      "gold_answer": "1000",
+      "predicted": "1000",
+      "confidence": 7.337,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 10,
+      "question": "What oversampling technique is used to handle class imbalance?",
+      "gold_answer": "SMOTE",
+      "predicted": "confidence score and typology",
+      "confidence": 7.525,
+      "exact_match": 0,
+      "token_f1": 0.0
+    },
+    {
+      "id": 11,
+      "question": "What is the n_estimators value used in the Random Forest model?",
+      "gold_answer": "150",
+      "predicted": "15",
+      "confidence": 6.77,
+      "exact_match": 0,
+      "token_f1": 0.0
+    },
+    {
+      "id": 12,
+      "question": "What is the max_depth value used in the Random Forest model?",
+      "gold_answer": "25",
+      "predicted": "3.2.1.8",
+      "confidence": 6.785,
+      "exact_match": 0,
+      "token_f1": 0.0
+    },
+    {
+      "id": 13,
+      "question": "What library is used for model explainability?",
+      "gold_answer": "SHAP",
+      "predicted": "SHAP",
+      "confidence": 9.041,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 14,
+      "question": "What framework is used for the web interface?",
+      "gold_answer": "Streamlit",
+      "predicted": "Streamlit",
+      "confidence": 9.179,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 15,
+      "question": "What Python library interfaces with the Twitter API?",
+      "gold_answer": "Tweepy",
+      "predicted": "Neural Information Processing Systems",
+      "confidence": 7.94,
+      "exact_match": 0,
+      "token_f1": 0.0
+    },
+    {
+      "id": 16,
+      "question": "What library is used to model and analyze user interaction graphs?",
+      "gold_answer": "NetworkX",
+      "predicted": "Networkx",
+      "confidence": 9.077,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 17,
+      "question": "What library is used to compute sentiment polarity of tweets?",
+      "gold_answer": "TextBlob",
+      "predicted": "Scikit-learn",
+      "confidence": 6.709,
+      "exact_match": 0,
+      "token_f1": 0.0
+    },
+    {
+      "id": 18,
+      "question": "What is the minimum RAM requirement?",
+      "gold_answer": "16 GB",
+      "predicted": "16 GB",
+      "confidence": 5.885,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 19,
+      "question": "What is the minimum storage requirement?",
+      "gold_answer": "At least 35 GB free space",
+      "predicted": "At least 35 GB free space",
+      "confidence": 8.307,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 20,
+      "question": "What programming language is used?",
+      "gold_answer": "Python 3.10 or later",
+      "predicted": "Python 3.10 or later",
+      "confidence": 7.438,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 21,
+      "question": "What is the macro F1 score on training folds?",
+      "gold_answer": "0.96",
+      "predicted": "0.96",
+      "confidence": 8.396,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 22,
+      "question": "How many recent tweets does collect_tweets fetch per account?",
+      "gold_answer": "15",
+      "predicted": "50",
+      "confidence": 7.548,
+      "exact_match": 0,
+      "token_f1": 0.0
+    },
+    {
+      "id": 23,
+      "question": "What version control system is used?",
+      "gold_answer": "Git and GitHub",
+      "predicted": "Git and GitHub",
+      "confidence": 9.657,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 24,
+      "question": "What is the precision of the Bot Typology classifier?",
+      "gold_answer": "1.00",
+      "predicted": "1.00",
+      "confidence": 8.443,
+      "exact_match": 1,
+      "token_f1": 1.0
+    },
+    {
+      "id": 25,
+      "question": "What IDE is used for development?",
+      "gold_answer": "Visual Studio Code",
+      "predicted": "joblib",
+      "confidence": 7.209,
+      "exact_match": 0,
+      "token_f1": 0.0
+    }
+  ]
+}
